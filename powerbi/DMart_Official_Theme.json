@@ -1,0 +1,25 @@
+{
+  "name": "DMart Official Brand Theme",
+  "dataColors": [
+    "#0B6F3A",
+    "#25A541",
+    "#FFE589",
+    "#EE4224",
+    "#0186A7",
+    "#10B981",
+    "#D97706",
+    "#064E3B"
+  ],
+  "background": "#F2F7F3",
+  "foreground": "#111827",
+  "tableAccent": "#0B6F3A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#FFFFFF"}}}],
+        "border": [{"show": true, "color": {"solid": {"color": "#CFE3D4"}}, "radius": 8}],
+        "title": [{"fontColor": {"solid": {"color": "#0B6F3A"}}, "fontSize": 11, "bold": true}]
+      }
+    }
+  }
+}

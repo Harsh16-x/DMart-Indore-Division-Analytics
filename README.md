@@ -62,7 +62,7 @@ DMart_Indore_Division_Analytics/
 ## 🚀 How to Run This Project
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/<your-username>/DMart-Indore-Division-Analytics.git
+   git clone https://github.com/Harsh16-x/DMart-Indore-Division-Analytics.git
    cd DMart-Indore-Division-Analytics
    ```
 2. **Run Python Automation Script:**
